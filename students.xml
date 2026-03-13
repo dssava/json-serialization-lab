@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<StudentRegistry xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Students>
+    <Student FullName="Іван Петренко" GroupName="П-21" Age="19" AverageScore="88.5" />
+    <Student FullName="Олена Савчук" GroupName="П-21" Age="18" AverageScore="91.3" />
+    <Student FullName="Дені" GroupName="P-21" Age="18" AverageScore="75" />
+  </Students>
+</StudentRegistry>

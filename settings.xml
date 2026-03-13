@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppSettings XmlDataFilePath="students.xml" JsonDataFilePath="students.json" AutoSaveMinutes="10" XmlLogFilePath="log.xml" />

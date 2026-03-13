@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LogBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Entries>
+    <Entry Timestamp="2026-03-13 14:30:00" Level="INFO" Message="Створено початкові файли програми." />
+    <Entry Timestamp="2026-03-13 14:36:29" Level="INFO" Message="Програму запущено." />
+    <Entry Timestamp="2026-03-13 14:36:29" Level="INFO" Message="XML дані завантажено. Кількість записів: 2." />
+    <Entry Timestamp="2026-03-13 14:36:29" Level="INFO" Message="JSON дані завантажено. Кількість записів: 2." />
+    <Entry Timestamp="2026-03-13 14:37:56" Level="INFO" Message="Додано студента: Дені." />
+    <Entry Timestamp="2026-03-13 14:37:56" Level="INFO" Message="Виконано серіалізацію даних у XML та JSON." />
+  </Entries>
+</LogBook>
